@@ -102,21 +102,21 @@ class DiscoverScreen extends StatelessWidget {
               // HIGHWAYS SECTION
               _sectionHeader("🛣️ New & Upgraded Highways"),
               const SizedBox(height: 10),
-              ...highways.map((item) => _itemCard(context, item)).toList(),
+              ...highways.map((item) => _itemCard(context, item)),
 
               const SizedBox(height: 26),
 
               // FLIGHTS SECTION
               _sectionHeader("✈️ New Flight Routes & Airlines"),
               const SizedBox(height: 10),
-              ...flights.map((item) => _itemCard(context, item)).toList(),
+              ...flights.map((item) => _itemCard(context, item)),
 
               const SizedBox(height: 26),
 
               // BUS SECTION
               _sectionHeader("🚌 Intercity & Electric Bus Networks"),
               const SizedBox(height: 10),
-              ...buses.map((item) => _itemCard(context, item)).toList(),
+              ...buses.map((item) => _itemCard(context, item)),
 
               const SizedBox(height: 26),
             ],

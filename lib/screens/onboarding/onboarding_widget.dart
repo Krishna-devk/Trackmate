@@ -24,9 +24,9 @@ class OnboardingData {
 
 class OnboardingWidget extends StatefulWidget {
   const OnboardingWidget({
-    Key? key,
+    super.key,
     required this.pageController,
-  }) : super(key: key);
+  });
 
   final PageController pageController;
 

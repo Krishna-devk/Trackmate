@@ -33,7 +33,7 @@ class _PlannedTripScreenState extends State<PlannedTripScreen> {
   String? _modeOfTravel;
   String? _tripPurpose;
   int _companions = 0;
-  DateTime _startDate = DateTime.now().add(const Duration(days: 1));
+  final DateTime _startDate = DateTime.now().add(const Duration(days: 1));
   DateTime? _endDate;
 
   bool _isLoading = false;

@@ -157,7 +157,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                   filled: true,
                   fillColor: Color(0xFF2A2A3E),
                 ),
-                value: gender,
+                initialValue: gender,
                 dropdownColor: const Color(0xFF2A2A3E),
                 items: genderOptions
                     .map((e) => DropdownMenuItem(value: e, child: Text(e)))
@@ -174,7 +174,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                   filled: true,
                   fillColor: Color(0xFF2A2A3E),
                 ),
-                value: blood,
+                initialValue: blood,
                 dropdownColor: const Color(0xFF2A2A3E),
                 items: bloodGroups
                     .map((e) => DropdownMenuItem(value: e, child: Text(e)))

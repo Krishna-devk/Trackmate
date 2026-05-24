@@ -3,7 +3,7 @@ import 'package:get/get.dart';
 import 'package:trackmate_app/controllers/profile_controller.dart';
 
 class TrustedContactsScreen extends StatelessWidget {
-  TrustedContactsScreen({super.key});
+  const TrustedContactsScreen({super.key});
 
   // 🚨 Emergency contacts (static)
   final List<Map<String, String>> emergencyContacts = const [

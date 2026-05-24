@@ -5,7 +5,7 @@ import 'dart:convert';
 class ChatScreen extends StatefulWidget {
   final String? initialMessage;
 
-  ChatScreen({this.initialMessage});
+  const ChatScreen({super.key, this.initialMessage});
 
   @override
   _ChatScreenState createState() => _ChatScreenState();
@@ -249,7 +249,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
 class ChatBubble extends StatelessWidget {
   final Message message;
-  const ChatBubble({required this.message});
+  const ChatBubble({super.key, required this.message});
 
   @override
   Widget build(BuildContext context) {

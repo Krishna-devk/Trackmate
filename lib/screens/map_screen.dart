@@ -135,8 +135,8 @@ class _MapScreenState extends State<MapScreen> {
             child: FloatingActionButton(
               heroTag: 'location',
               backgroundColor: Colors.white,
-              child: const Icon(Icons.my_location, color: Color(0xFF00adb5)),
               onPressed: _getCurrentLocation,
+              child: const Icon(Icons.my_location, color: Color(0xFF00adb5)),
             ),
           ),
 
@@ -283,7 +283,7 @@ class _MapScreenState extends State<MapScreen> {
                   icon: Icons.access_time,
                   label: 'Duration',
                   value: _durationMinutes != null
-                      ? '${_durationMinutes} min'
+                      ? '$_durationMinutes min'
                       : '--',
                 ),
                 _buildStatCard(

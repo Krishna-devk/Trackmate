@@ -11,13 +11,13 @@ class EditTripDialog extends StatefulWidget {
   final Function() onSuccess;
 
   const EditTripDialog({
-    Key? key,
+    super.key,
     required this.tripId,
     this.currentFuelExpense,
     this.currentParkingCost,
     this.currentTollCost,
     required this.onSuccess,
-  }) : super(key: key);
+  });
 
   @override
   State<EditTripDialog> createState() => _EditTripDialogState();

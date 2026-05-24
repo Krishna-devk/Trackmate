@@ -1,5 +1,5 @@
-# 🚗 TrackMate – Smart India Hackathon 2025 Winner 🏆  
-### Problem Statement 25082 – NATPAC (Govt. of Kerala)
+# 🚗 TrackMate   
+
 **FULLY WORKING CODE IS IN main BRANCH**
 
 PROTOTYPE---https://www.figma.com/proto/kk1yRudVxwaC19692YoSG0/Final-Trackmate?page-id=0%3A1&node-id=1-6&viewport=2430%2C664%2C0.03&t=8SPb2DXKJbRRLjyG-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=1%3A6
@@ -88,8 +88,7 @@ Problem Statement 25082 (Govt. of Kerala – NATPAC)
 
 ---
 
-## 📂 Source Code
-https://github.com/indwar7/trackmatee.git
+
 
 
 

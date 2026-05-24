@@ -22,7 +22,7 @@ class DailyScoreResponse {
   });
 
   factory DailyScoreResponse.fromJson(Map<String, dynamic> json) {
-    double _toDouble(dynamic v) {
+    double toDouble(dynamic v) {
       if (v == null) return 0.0;
       if (v is num) return v.toDouble();
       return double.tryParse(v.toString()) ?? 0.0;
@@ -31,9 +31,9 @@ class DailyScoreResponse {
     return DailyScoreResponse(
       score: json["score"] ?? 0,
       date: json["date"] ?? "",
-      distanceTravelled: _toDouble(json["distance_travelled"]),
-      co2Emissions: _toDouble(json["co2_emissions"]),
-      fuelCost: _toDouble(json["fuel_cost"]),
+      distanceTravelled: toDouble(json["distance_travelled"]),
+      co2Emissions: toDouble(json["co2_emissions"]),
+      fuelCost: toDouble(json["fuel_cost"]),
       tripsCount: json["trips_count"] ?? 0,
     );
   }
@@ -125,7 +125,7 @@ class ChartPoint {
   ChartPoint({required this.date, required this.value});
 
   factory ChartPoint.fromJson(Map<String, dynamic> json) {
-    double _toDouble(dynamic v) {
+    double toDouble(dynamic v) {
       if (v == null) return 0.0;
       if (v is num) return v.toDouble();
       return double.tryParse(v.toString()) ?? 0.0;
@@ -133,7 +133,7 @@ class ChartPoint {
 
     return ChartPoint(
       date: json["date"] ?? "",
-      value: _toDouble(json["value"]),
+      value: toDouble(json["value"]),
     );
   }
 }

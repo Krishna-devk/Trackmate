@@ -10,10 +10,10 @@ class TranslatedText extends StatefulWidget {
 
   const TranslatedText(
       this.text, {
-        Key? key,
+        super.key,
         this.style,
         this.textAlign,
-      }) : super(key: key);
+      });
 
   @override
   State<TranslatedText> createState() => _TranslatedTextState();

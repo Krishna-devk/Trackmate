@@ -4,7 +4,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:get/get.dart';
 
 class CaptureIdScreen extends StatefulWidget {
-  const CaptureIdScreen({Key? key, required bool isFront}) : super(key: key);
+  const CaptureIdScreen({super.key, required bool isFront});
 
   @override
   State<CaptureIdScreen> createState() => _CaptureIdScreenState();

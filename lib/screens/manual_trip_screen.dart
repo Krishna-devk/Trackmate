@@ -53,8 +53,8 @@ class _ManualTripScreenState extends State<ManualTripScreen> {
   final _totalCostController = TextEditingController();
 
   bool _isLoading = false;
-  Set<Marker> _markers = {};
-  Set<Polyline> _polylines = {};
+  final Set<Marker> _markers = {};
+  final Set<Polyline> _polylines = {};
 
   // ADD YOUR GOOGLE PLACES API KEY HERE
   static const String _placesApiKey = 'AIzaSyAtGcgY_MayhcKQRUJRTRoV5d3vvxOYOwQ';

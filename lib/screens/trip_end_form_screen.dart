@@ -562,7 +562,7 @@ class _TripEndFormScreenState extends State<TripEndFormScreen> {
               ),
             ),
           DropdownButtonFormField<String>(
-            value: _modeController.text,
+            initialValue: _modeController.text,
             dropdownColor: const Color(0xFF16213e),
             style: const TextStyle(color: Colors.white),
             decoration: InputDecoration(
@@ -600,7 +600,7 @@ class _TripEndFormScreenState extends State<TripEndFormScreen> {
     return Padding(
       padding: const EdgeInsets.only(bottom: 16),
       child: DropdownButtonFormField<String>(
-        value: _purposeController.text,
+        initialValue: _purposeController.text,
         dropdownColor: const Color(0xFF16213e),
         style: const TextStyle(color: Colors.white),
         decoration: InputDecoration(
